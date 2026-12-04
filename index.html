@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ryosuke Kawai — Web Developer | 河合涼介</title>
+<meta name="description" content="Ryosuke Kawai (河合涼介) — HTML/CSS, WordPress and landing page coding. Small fixes, careful checks, on-time delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#top">Ryosuke Kawai <span>河合涼介</span></a>
+  <nav>
+    <a href="#work" data-en="Work" data-ja="制作物">Work</a>
+    <a href="#services" data-en="Services" data-ja="サービス">Services</a>
+    <a href="#process" data-en="Process" data-ja="進め方">Process</a>
+    <a href="#contact" data-en="Contact" data-ja="連絡先">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button id="lang-en" class="active" type="button">EN</button>
+    <button id="lang-ja" type="button">日本語</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="kicker" data-en="Web developer — Tokyo, remote" data-ja="Web制作 — 東京・フルリモート">Web developer — Tokyo, remote</p>
+    <h1>Ryosuke<br>Kawai</h1>
+    <p class="jp-name" lang="ja">河合涼介</p>
+    <p class="lede" data-en="Small websites, fixed and built properly. HTML/CSS fixes, WordPress fixes, and landing pages coded from Figma — checked on PC and mobile, delivered on time."
+       data-ja="小さなサイトを、きちんと直して、きちんと作ります。HTML/CSS修正、WordPress修正、FigmaからのLPコーディング。PCとスマホで確認して、納期通りに納品します。">Small websites, fixed and built properly. HTML/CSS fixes, WordPress fixes, and landing pages coded from Figma — checked on PC and mobile, delivered on time.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#work" data-en="See the work" data-ja="制作物を見る">See the work</a>
+      <a class="btn ghost" href="#contact" data-en="Work with me" data-ja="依頼する">Work with me</a>
+    </div>
+    <dl class="facts">
+      <div><dt data-en="Starting rate" data-ja="料金目安">Starting rate</dt><dd>¥1,200–1,500 / h</dd></div>
+      <div><dt data-en="Availability" data-ja="稼働">Availability</dt><dd data-en="20+ hours / week" data-ja="週20時間〜">20+ hours / week</dd></div>
+      <div><dt data-en="Reply" data-ja="返信">Reply</dt><dd data-en="Within 24 hours" data-ja="24時間以内">Within 24 hours</dd></div>
+    </dl>
+  </section>
+
+  <section id="work" class="work">
+    <h2 data-en="Work" data-ja="制作物">Work</h2>
+    <p class="section-note" data-en="Three samples. The TODO app below is live — try it. The other two are shown as they would be delivered: clean, responsive, and checked on mobile."
+       data-ja="3つのサンプルです。下のTODOアプリは実際に動きます。ほかの2つも、納品時と同じように、シンプルでレスポンシブ、スマホ確認済みです。">Three samples. The TODO app below is live — try it. The other two are shown as they would be delivered: clean, responsive, and checked on mobile.</p>
+
+    <article class="project">
+      <div class="project-text">
+        <h3 data-en="Sample landing page — from Figma" data-ja="サンプルLP — Figmaコーディング">Sample landing page — from Figma</h3>
+        <p data-en="One page, coded from a Figma design. Responsive layout, clear hierarchy, a form that works. This is the kind of LP I build for small businesses and campaigns."
+           data-ja="Figmaデザインからコーディングした1ページのLP。レスポンシブ、わかりやすい構成、使えるフォーム。小規模な事業やキャンペーン向けのLPです。">One page, coded from a Figma design. Responsive layout, clear hierarchy, a form that works. This is the kind of LP I build for small businesses and campaigns.</p>
+        <p class="tags">HTML · CSS · Figma · <span data-en="Responsive" data-ja="レスポンシブ">Responsive</span></p>
+        <a class="text-link" href="work/lp-sample/" data-en="Open the LP sample" data-ja="LPサンプルを開く">Open the LP sample</a>
+      </div>
+      <div class="project-preview lp-preview" aria-hidden="true">
+        <p class="lp-eyebrow">SAMPLE LP</p>
+        <p class="lp-title">A quiet café,<br>open late.</p>
+        <p class="lp-body">Coffee, books, and a table by the window.</p>
+        <span class="lp-cta">Book a table</span>
+      </div>
+    </article>
+
+    <article class="project reverse">
+      <div class="project-text">
+        <h3 data-en="TODO app — JavaScript" data-ja="TODOアプリ — JavaScript">TODO app — JavaScript</h3>
+        <p data-en="Add, complete and delete tasks. Saved in your browser, so it is still here when you come back. Built with plain JavaScript — no framework needed for a job this size."
+           data-ja="タスクの追加・完了・削除ができます。ブラウザに保存されるので、戻ってきても残っています。素のJavaScriptで作っています。この規模なら、フレームワークは不要です。">Add, complete and delete tasks. Saved in your browser, so it is still here when you come back. Built with plain JavaScript — no framework needed for a job this size.</p>
+        <p class="tags">JavaScript · localStorage</p>
+      </div>
+      <div class="project-preview todo-demo">
+        <form id="todo-form">
+          <label for="todo-input" data-en="Add a task" data-ja="タスクを追加">Add a task</label>
+          <div class="todo-row">
+            <input id="todo-input" type="text" placeholder="e.g. Fix the header on mobile" autocomplete="off">
+            <button type="submit" data-en="Add" data-ja="追加">Add</button>
+          </div>
+        </form>
+        <ul id="todo-list"></ul>
+        <p class="todo-empty" id="todo-empty" data-en="No tasks yet — add one above." data-ja="まだタスクがありません。上から追加してください。">No tasks yet — add one above.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-text">
+        <h3 data-en="This site — self-introduction" data-ja="このサイト — 自己紹介">This site — self-introduction</h3>
+        <p data-en="The page you are on. One page, bilingual, responsive. Profile, services, work, process and contact — everything a client needs to decide, and nothing they do not."
+           data-ja="いま見ているこのページです。1ページ、2言語、レスポンシブ。プロフィール、サービス、制作物、進め方、連絡先。依頼を決めるのに必要なものだけを、余計なものなしに。">The page you are on. One page, bilingual, responsive. Profile, services, work, process and contact — everything a client needs to decide, and nothing they do not.</p>
+        <p class="tags">HTML · CSS · JavaScript</p>
+      </div>
+      <div class="project-preview site-preview" aria-hidden="true">
+        <p class="site-big">Ryosuke<br>Kawai</p>
+        <p>河合涼介 — HTML / CSS / WordPress</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="services" class="services">
+    <h2 data-en="Services" data-ja="サービス">Services</h2>
+    <table>
+      <thead><tr><th data-en="What" data-ja="内容">What</th><th data-en="From" data-ja="料金">From</th><th data-en="Typical time" data-ja="目安">Typical time</th></tr></thead>
+      <tbody>
+        <tr><td><strong data-en="HTML / CSS fixes" data-ja="HTML / CSS修正">HTML / CSS fixes</strong><br><span data-en="Text, colour, buttons, spacing, layout and mobile fixes." data-ja="文字・色・ボタン・余白・レイアウト、スマホ表示の修正。">Text, colour, buttons, spacing, layout and mobile fixes.</span></td><td>¥5,000</td><td data-en="1–3 days" data-ja="1〜3日">1–3 days</td></tr>
+        <tr><td><strong data-en="WordPress fixes" data-ja="WordPress修正">WordPress fixes</strong><br><span data-en="Theme fixes, plugin setup, broken layout, content updates." data-ja="テーマ修正、プラグイン設定、表示崩れ対応、コンテンツ更新。">Theme fixes, plugin setup, broken layout, content updates.</span></td><td>¥10,000</td><td data-en="2–5 days" data-ja="2〜5日">2–5 days</td></tr>
+        <tr><td><strong data-en="Landing page coding" data-ja="LPコーディング">Landing page coding</strong><br><span data-en="One page from Figma, responsive, simple scripts." data-ja="Figmaから1ページをコーディング。レスポンシブ、簡単な動きにも対応。">One page from Figma, responsive, simple scripts.</span></td><td>¥18,000</td><td data-en="3–7 days" data-ja="3〜7日">3–7 days</td></tr>
+        <tr><td><strong data-en="Banner / SNS image fixes" data-ja="バナー・SNS画像修正">Banner / SNS image fixes</strong><br><span data-en="Banner and social image fixes, simple design adjustments." data-ja="バナー・SNS画像の修正、簡単なデザイン調整。">Banner and social image fixes, simple design adjustments.</span></td><td>¥3,000</td><td data-en="1–2 days" data-ja="1〜2日">1–2 days</td></tr>
+      </tbody>
+    </table>
+    <p class="note" data-en="Prices are starting prices. The final price depends on the scope — I confirm it before I start, in writing."
+       data-ja="料金は目安です。最終的な料金は内容によって変わります。作業前に、書面で確認します。">Prices are starting prices. The final price depends on the scope — I confirm it before I start, in writing.</p>
+  </section>
+
+  <section id="process" class="process">
+    <h2 data-en="How it works" data-ja="進め方">How it works</h2>
+    <ol>
+      <li><strong data-en="1. You send the job" data-ja="1. ご依頼を送る">1. You send the job</strong><span data-en="Details, files, and your deadline." data-ja="内容・ファイル・納期をお送りください。">Details, files, and your deadline.</span></li>
+      <li><strong data-en="2. I confirm the scope" data-ja="2. 内容を確認する">2. I confirm the scope</strong><span data-en="Price, delivery date, and any questions — before I start." data-ja="料金・納期・不明点を確認してから作業を始めます。">Price, delivery date, and any questions — before I start.</span></li>
+      <li><strong data-en="3. I build, and check" data-ja="3. 制作・確認する">3. I build, and check</strong><span data-en="On PC and mobile, before I show it to you." data-ja="PCとスマホで確認してからお見せします。">On PC and mobile, before I show it to you.</span></li>
+      <li><strong data-en="4. You review, I deliver" data-ja="4. 確認・納品する">4. You review, I deliver</strong><span data-en="Minor fixes included, then final delivery." data-ja="軽微な修正をして、納品します。">Minor fixes included, then final delivery.</span></li>
+    </ol>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 data-en="Work with me" data-ja="依頼する">Work with me</h2>
+    <p data-en="I am building my track record on CrowdWorks through clear communication, careful checks, and on-time delivery. Small jobs are welcome — that is where good working relationships start."
+       data-ja="クラウドワークスでの実績はまだこれからですが、丁寧な連絡と納期厳守で信頼を積み上げていきます。小さなご依頼も歓迎です。良い関係は、小さな仕事から始まります。">I am building my track record on CrowdWorks through clear communication, careful checks, and on-time delivery. Small jobs are welcome — that is where good working relationships start.</p>
+    <a class="btn" href="https://crowdworks.jp/" data-en="Find me on CrowdWorks — Ryosuke Kawai" data-ja="クラウドワークスで探す — 河合涼介">Find me on CrowdWorks — Ryosuke Kawai</a>
+    <p class="note" data-en="Replace the link above with your real CrowdWorks profile URL once it is published."
+       data-ja="クラウドワークスのプロフィールを公開したら、上のリンクを実際のURLに置き換えてください。">Replace the link above with your real CrowdWorks profile URL once it is published.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Ryosuke Kawai — 河合涼介 · HTML / CSS / JavaScript / WordPress</p>
+  <p data-en="Built with plain HTML, CSS and JavaScript. No framework, no tracking." data-ja="素のHTML・CSS・JavaScriptで作っています。フレームワークなし、トラッキングなし。">Built with plain HTML, CSS and JavaScript. No framework, no tracking.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
