@@ -1,42 +1,40 @@
-# Ryosuke Kawai (河合涼介) — Portfolio Site
+# Ryosuke Kawai (河合涼介) — Portfolio
 
-A static, bilingual (EN / 日本語) portfolio site built with plain HTML, CSS, and JavaScript. No frameworks, no build step, no tracking.
+Web developer based in Tokyo (remote), specializing in HTML/CSS fixes, WordPress fixes, landing page coding from Figma, and banner/SNS image adjustments.
 
-## Files
+**Live site:** [https://rkedgelabsa.github.io/](https://rkedgelabsa.github.io/)  
+**GitHub:** [https://github.com/rkedgelabsA](https://github.com/rkedgelabsA)  
+**Repository:** `rkedgelabsA/rkedgelabsA.github.io`  
+**CrowdWorks:** Ryosuke Kawai (河合涼介)
 
-- `index.html` — Main portfolio page (profile, work samples, services, process, contact)
-- `style.css` — Responsive styles with visible focus states and `prefers-reduced-motion` support
-- `script.js` — EN/JP language toggle (`data-en` / `data-ja`) and interactive TODO app saved in `localStorage`
-- `work/lp-sample/index.html` — Standalone HTML/CSS sample landing page for a quiet late-open café
+## Services & Starting Prices
 
-## Before Publishing
+| Service | Details | From | Typical time |
+| --- | --- | --- | --- |
+| **HTML / CSS fixes** | Text, colour, buttons, spacing, layout and mobile fixes | ¥5,000 | 1–3 days |
+| **WordPress fixes** | Theme fixes, plugin setup, broken layout, content updates | ¥10,000 | 2–5 days |
+| **Landing page coding** | One page from Figma, responsive, simple scripts | ¥18,000 | 3–7 days |
+| **Banner / SNS image fixes** | Banner and social image fixes, simple design adjustments | ¥3,000 | 1–2 days |
 
-1. **Update the CrowdWorks link:** In `index.html`, replace the placeholder `https://crowdworks.jp/` link in the `#contact` section with your real CrowdWorks profile URL once it is live, and remove the reminder note below it.
+- **Starting rate:** ¥1,200–1,500 / h
+- **Availability:** 20+ hours / week
+- **Reply:** Within 24 hours
 
-## Publishing on GitHub Pages
+Prices are starting prices; final scope and pricing are confirmed in writing before work begins.
 
-Since the GitHub username is not set yet, replace `<username>` below with your actual GitHub username.
+## Work Samples
 
-### Option A: User site (`https://<username>.github.io/`)
+1. **Sample landing page — from Figma** (`work/lp-sample/index.html`): A standalone, responsive HTML/CSS landing page for a quiet late-open café (*Yoru no Mado*), including menu, hours, and a booking form.
+2. **TODO app — JavaScript**: An interactive task list embedded on the main page (add, complete, and delete tasks), persisted in `localStorage` with plain JavaScript.
+3. **Portfolio site** (`index.html`): A bilingual (EN / 日本語), responsive single-page portfolio covering profile, work samples, services, process, and contact.
 
-1. Create a new public repository on GitHub named `<username>.github.io`.
-2. Initialize git in this folder and push the files to the `main` branch:
+## Tech Stack
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio site"
-   git branch -M main
-   git remote add origin https://github.com/<username>/<username>.github.io.git
-   git push -u origin main
-   ```
+- **Languages:** Plain HTML, CSS, and JavaScript (no frameworks, no build step, no tracking)
+- **Fonts:** Noto Serif JP, LINE Seed JP, and Inter
+- **Accessibility & UX:** Responsive layout, visible focus states, and `prefers-reduced-motion` support
 
-3. GitHub Pages will publish the site automatically at `https://<username>.github.io/` (usually within a minute or two).
+## How to View
 
-### Option B: Project site (any repository name)
-
-1. Create a new public repository on GitHub (for example, `portfolio`).
-2. Push these files to the `main` branch.
-3. In the repository on GitHub, go to **Settings → Pages**.
-4. Under **Build and deployment**, set **Source** to **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
-5. The site will be published at `https://<username>.github.io/<repo-name>/`.
+- Visit the live site at [https://rkedgelabsa.github.io/](https://rkedgelabsa.github.io/).
+- Or clone this repository and open `index.html` directly in any modern browser.

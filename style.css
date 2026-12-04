@@ -327,7 +327,7 @@ h2::after {
   content: "→";
 }
 
-/* Project Previews (each distinct, not identical SaaS cards) */
+/* Project Previews */
 .project-preview {
   border-radius: var(--radius);
   border: 1px solid var(--line);
